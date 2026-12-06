@@ -35,5 +35,9 @@ int main()
     cout<<"objB: "<<objB.getInfo()<<endl;
     cout<<"objA2 "<<objA2.getBinfo()<<endl;
     cout<<endl;
+
+    //Kiinnostavaa vaikka aika harmaata, vähän kutkuttaa että referenssi/pointterit voivat auttaa muokkamaan 'out of scope' dataa.
+    //Tosin olen nytten kuumeinen ja sairaana niin vähän vaikea alkaa purkamaan tätä kauheasti.
+    //Mutta varmaan joskus sitten terveenä puran paremmin, hyvää itsenäisyyspäivää!
     return 0;
 }
